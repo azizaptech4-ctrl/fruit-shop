@@ -1,32 +1,169 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Fruit Shop | Contact us</title>
-  <meta name="description" content="Explore fresh fruit by the kilo and build your own basket in this Karachi storefront demo.">
-  <link rel="stylesheet" href="style.css">
-  <script defer src="shop.js"></script>
-</head>
-<body>
-  <a class="skip" href="#main">Skip to content</a>
-  <div class="strip">Karachi  ·  Free delivery on orders over Rs 1,499</div>
-  <header class="wrap">
-    <a class="logo" href="index.html"><svg viewBox="0 0 40 44" aria-hidden="true"><path fill="#194732" d="M20 15Q18 1 36 1Q34 14 20 15M19 15Q6 15 5 4Q18 4 19 15"/><circle cx="19" cy="28" r="15" fill="#ff822c"/><path d="M9 27q1-6 7-8" stroke="white" stroke-width="2.5" fill="none" stroke-linecap="round"/></svg>Fruitshop</a>
-    <nav><a href="index.html">Home</a><a href="shop.html">Shop</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav>
-    <div class="tools">
-      <button data-act="search" aria-label="Search fruit"></button>
-      <button data-act="saved" aria-label="Wishlist"></button>
-      <button data-act="cart" class="primary"></button>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Contact FruitShop for product enquiries, delivery information, feedback, and frequently asked questions."
+    />
+    <meta name="author" content="Azizur Rahman" />
+
+    <title>FruitShop | Contact Us</title>
+
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="shop.js"></script>
+  </head>
+
+  <body>
+    <!-- Accessibility -->
+    <a class="skip" href="#main">Skip to content</a>
+
+    <!-- Announcement Bar -->
+    <div class="strip">
+      Karachi · Free delivery on orders over Rs 1,499
     </div>
-  </header>
-  <main id="main"><section class="wrap split contact"><div><div class="eyebrow">Contact us</div><h1>Get in touch<span>.</span></h1><p>Ask Aziz Ur Rehman about the fruit selection or share feedback on the store.</p><a class="primary" href="mailto:aziz4@gmail.com">aziz4@gmail.com ↗</a><p><small>Portfolio demo. Please leave payment and address details out of your email.</small></p></div><div class="faq"><h2>FAQs</h2>
-<details><summary>How much is delivery?</summary>Karachi delivery is Rs 150, or free from Rs 1,500 before discounts.</details>
-<details><summary>Can I place a real order?</summary>No. Checkout simulates cash on delivery. No money changes hands and no fruit is shipped.</details>
-<details><summary>How do I change my order?</summary>Use the cart controls before checkout. Completed demos can be cleared under My orders.</details>
-<details><summary>Is there a returns policy?</summary>There are no purchases or returns in this demo.</details><details><summary>Where are my favourites?</summary>Select the heart in the header to open your wishlist on this device.</details></div></section></main><footer><div class="wrap row"><b>Fruitshop</b><a href="shop.html">Shop all</a><a href="about.html">About us</a><a href="contact.html">Contact & FAQ</a><button data-act="history">My orders</button><button data-act="policy">Delivery & privacy</button><small>Portfolio demo</small></div></footer>
-  <dialog aria-labelledby="title"></dialog>
-  <div id="toast" role="status"></div>
-  <noscript>Enable JavaScript to shop.</noscript>
-</body>
+
+    <!-- Header -->
+    <header class="wrap">
+      <!-- Logo -->
+      <a class="logo" href="index.html">
+        <svg viewBox="0 0 40 44" aria-hidden="true">
+          <path
+            fill="#194732"
+            d="M20 15Q18 1 36 1Q34 14 20 15M19 15Q6 15 5 4Q18 4 19 15"
+          />
+          <circle cx="19" cy="28" r="15" fill="#ff822c" />
+          <path
+            d="M9 27q1-6 7-8"
+            stroke="white"
+            stroke-width="2.5"
+            fill="none"
+            stroke-linecap="round"
+          />
+        </svg>
+        Fruitshop
+      </a>
+
+      <!-- Navigation -->
+      <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="about.html">About</a>
+        <a href="contact.html" aria-current="page">Contact</a>
+      </nav>
+
+      <!-- Header Tools -->
+      <div class="tools">
+        <button
+          type="button"
+          data-act="search"
+          aria-label="Search fruit"
+        ></button>
+
+        <button
+          type="button"
+          data-act="saved"
+          aria-label="Wishlist"
+        ></button>
+
+        <button
+          type="button"
+          data-act="cart"
+          class="primary"
+          aria-label="Shopping cart"
+        ></button>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main id="main">
+      <section class="wrap split contact">
+        <!-- Contact Information -->
+        <div>
+          <div class="eyebrow">Contact Us</div>
+
+          <h1>Get in touch<span>.</span></h1>
+
+          <p>
+            Ask Azizur Rahman about the fruit selection or share your
+            feedback about the store.
+          </p>
+
+          <a class="primary" href="mailto:aziz4@gmail.com">
+            aziz4@gmail.com ↗
+          </a>
+
+          <p>
+            <small>
+              Portfolio demo. Please leave payment and address details
+              out of your email.
+            </small>
+          </p>
+        </div>
+
+        <!-- Frequently Asked Questions -->
+        <div class="faq">
+          <h2>FAQs</h2>
+
+          <details>
+            <summary>How much is delivery?</summary>
+            Karachi delivery is Rs 150, or free on orders of Rs 1,500
+            or more before discounts.
+          </details>
+
+          <details>
+            <summary>Can I place a real order?</summary>
+            No. Checkout simulates cash on delivery. No money changes
+            hands and no fruit is shipped.
+          </details>
+
+          <details>
+            <summary>How do I change my order?</summary>
+            Use the cart controls before checkout. Completed demo
+            orders can be cleared under My Orders.
+          </details>
+
+          <details>
+            <summary>Is there a returns policy?</summary>
+            There are no real purchases or returns in this demo.
+          </details>
+
+          <details>
+            <summary>Where are my favourites?</summary>
+            Select the heart icon in the header to open your wishlist
+            on this device.
+          </details>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+      <div class="wrap row">
+        <b>Fruitshop</b>
+
+        <a href="shop.html">Shop all</a>
+        <a href="about.html">About us</a>
+        <a href="contact.html">Contact &amp; FAQ</a>
+
+        <button type="button" data-act="history">My orders</button>
+
+        <button type="button" data-act="policy">
+          Delivery &amp; privacy
+        </button>
+
+        <small>Portfolio demo</small>
+      </div>
+    </footer>
+
+    <!-- Modal -->
+    <dialog aria-labelledby="title"></dialog>
+
+    <!-- Toast Notification -->
+    <div id="toast" role="status"></div>
+
+    <!-- JavaScript Disabled Message -->
+    <noscript>Enable JavaScript to shop.</noscript>
+  </body>
 </html>
