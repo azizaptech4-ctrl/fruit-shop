@@ -1,12 +1,12 @@
 # 🍏 FruitShop — E-Commerce Website
 
-A modern, responsive, and interactive fruit shopping website designed and developed using HTML5, CSS3, and JavaScript.
+A modern, responsive, and interactive fruit shopping website built using HTML5, CSS3, and JavaScript.
 
-The project focuses on clean UI design, intuitive navigation, responsive layouts, and a seamless shopping experience.
+This is my first web development project, created as part of my learning journey as an ACCP AI student.
 
 ## 🚀 Live Demo
 
-[View Live Website](https://fouziamahjabeen.github.io/fruit-shop/)
+[View Live Website](https://azizaptech4-ctrl.github.io/fruit-shop/)
 
 ## 🛠️ Technologies Used
 
@@ -14,25 +14,30 @@ The project focuses on clean UI design, intuitive navigation, responsive layouts
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 ## 📖 Project Overview
 
-FruitShop is a multi-page e-commerce frontend application
-that allows users to explore fresh fruits, search products,
+FruitShop is a multi-page e-commerce frontend website
+that allows users to browse fresh fruits, search products,
 manage their shopping cart, save favourite products,
 and experience a simulated checkout process.
 
-The website is built using pure HTML, CSS, and JavaScript
-without any external JavaScript frameworks.
+The purpose of this project is to develop and demonstrate
+practical skills in frontend web development, responsive
+design, and JavaScript functionality.
+
+The website is built using HTML, CSS, and JavaScript
+without external JavaScript frameworks.
 
 ## ✨ Features
 
-- Modern and clean user interface
-- Responsive web design
+- Modern and responsive user interface
+- Multi-page website
 - Interactive hero slider
 - Product listing
 - Product details
-- Product search functionality
+- Product search
 - Category-based filtering
 - Price and alphabetical sorting
 - Add to cart functionality
@@ -40,7 +45,7 @@ without any external JavaScript frameworks.
 - Product quantity management
 - Wishlist functionality
 - Buy Now functionality
-- Discount coupon functionality
+- Discount coupons
 - Automatic price calculation
 - Delivery fee calculation
 - Checkout form validation
@@ -51,7 +56,6 @@ without any external JavaScript frameworks.
 - Interactive hover effects
 - Toast notifications
 - Frequently asked questions
-- Reduced motion support
 
 ## 📄 Website Pages
 
@@ -59,12 +63,12 @@ without any external JavaScript frameworks.
 |------|-------------|
 | Home | Featured products and promotional content |
 | Shop | Product browsing, searching and filtering |
-| About Us | Brand introduction and information |
+| About Us | Introduction and information about the store |
 | Contact Us | Contact information and FAQs |
 
 ## 📱 Responsive Design
 
-The website includes responsive layouts for different screen sizes.
+The website includes responsive layouts for different devices.
 
 - Desktop
 - Laptop
@@ -72,8 +76,8 @@ The website includes responsive layouts for different screen sizes.
 - Mobile
 - Small mobile devices
 
-CSS Grid, Flexbox, and Media Queries are used to create
-flexible and responsive layouts.
+CSS Grid, Flexbox, and Media Queries are used to
+create flexible layouts across different screen sizes.
 
 ## 📂 Project Structure
 
@@ -98,34 +102,56 @@ fruit-shop/
     └── images.webp
 ```
 
-## 🎨 UI/UX Design
+## 💻 HTML Concepts
 
-The design focuses on creating a simple and enjoyable
-online shopping experience.
+- Semantic HTML
+- Forms and input fields
+- Navigation menus
+- Buttons and links
+- Images and multimedia
+- Multi-page website structure
 
-- Consistent visual hierarchy
-- Clean typography
-- Accessible navigation
-- Consistent spacing
-- Interactive components
-- Clear call-to-action buttons
-- Responsive product cards
-- User-friendly checkout experience
+## 🎨 CSS Concepts
 
-## 💻 JavaScript Functionality
+- CSS Flexbox
+- CSS Grid
+- CSS Variables
+- Media Queries
+- Responsive layouts
+- CSS Transitions
+- CSS Animations
+- Hover effects
+- Positioning and spacing
 
-JavaScript is used to handle:
+## ⚡ JavaScript Concepts
 
+- Variables and data types
+- Arrays and objects
+- Functions
+- Conditional statements
+- Loops
 - DOM manipulation
 - Event handling
 - Dynamic product rendering
-- Shopping cart management
-- Wishlist management
-- Search and filtering
 - Form validation
-- Price calculations
 - Local storage
-- Interactive UI components
+- Array methods
+- Template literals
+- Price calculations
+
+## 🎯 Learning Objectives
+
+As my first web development project, FruitShop
+focuses on developing practical knowledge of:
+
+- Building a complete multi-page website
+- Writing clean and organized code
+- Creating responsive web layouts
+- Adding interactivity using JavaScript
+- Managing data using local storage
+- Understanding e-commerce functionality
+- Improving problem-solving skills
+- Understanding GitHub and website deployment
 
 ## ⚙️ How to Run Locally
 
@@ -136,33 +162,48 @@ JavaScript is used to handle:
 
 No additional dependencies or build tools are required.
 
+## 🔮 Future Improvements
+
+- User registration and login
+- Backend integration
+- Database connectivity
+- Online payment integration
+- Product reviews and ratings
+- Admin dashboard
+- Real-time order tracking
+- Inventory management
+
 ## 🌐 Deployment
 
-This project is configured for deployment using GitHub Pages.
+This project is prepared for deployment using GitHub Pages.
 
 ## 📌 Project Status
 
 Frontend implementation completed.
 
-This project is developed for portfolio and demonstration
-purposes. Checkout and order processing are simulated.
+This project is created for educational and portfolio
+purposes as part of my web development learning journey.
 
-Real payment processing, authentication, and backend
-services are not integrated.
+Checkout and order processing are simulated.
+Real payments and backend services are not integrated.
 
-## 👩‍💻 Author
+## 👨‍💻 Author
 
-**Fouzia Mahjabeen**
+**Azizur Rahman**
 
-Product Designer | UI/UX Designer
+ACCP AI Student | Aspiring Web Developer
 
-- [Portfolio](https://fouziamahjabeen.github.io/)
-- [LinkedIn](https://www.linkedin.com/in/fouzia-mahjabeen-7606b7221/)
-- [Behance](https://www.behance.net/fouziarais)
+Currently learning web development and exploring
+modern technologies to build practical and interactive
+web applications.
 
 ## 🏷️ Project Keywords
 
 HTML5 • CSS3 • JavaScript • Responsive Web Design •
-E-commerce Website • Frontend Development • UI/UX Design •
+E-commerce Website • Frontend Development •
 Shopping Cart • Local Storage • CSS Animations •
-Web Development • DOM Manipulation
+DOM Manipulation • Web Development • Beginner Project
+
+---
+
+⭐ If you like this project, feel free to give it a star.
