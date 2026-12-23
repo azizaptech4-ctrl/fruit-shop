@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fruit Shop | Fresh fruit in Karachi</title>
+  <meta name="description" content="Explore fresh fruit by the kilo and build your own basket in this Karachi storefront demo.">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="shop.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="strip">Karachi  ·  Free delivery on orders over Rs 1,499</div>
+  <header class="wrap">
+    <a class="logo" href="index.html"><svg viewBox="0 0 40 44" aria-hidden="true"><path fill="#194732" d="M20 15Q18 1 36 1Q34 14 20 15M19 15Q6 15 5 4Q18 4 19 15"/><circle cx="19" cy="28" r="15" fill="#ff822c"/><path d="M9 27q1-6 7-8" stroke="white" stroke-width="2.5" fill="none" stroke-linecap="round"/></svg>Fruitshop</a>
+    <nav><a href="index.html">Home</a><a href="shop.html">Shop</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav>
+    <div class="tools">
+      <button data-act="search" aria-label="Search fruit"></button>
+      <button data-act="saved" aria-label="Wishlist"></button>
+      <button data-act="cart" class="primary"></button>
+    </div>
+  </header>
+  <main id="main"><section class="hero" aria-label="Featured fruit">
+      <div class="photo"><img id="feature" src="images/mango.webp" alt="Golden mangoes"></div>
+      
+      <div class="copy">
+        <div class="eyebrow">Fruit of the season</div>
+        <h1>Golden<br><em>mangoes.</em></h1>
+        <p id="pitch">Sweet, juicy and ready for your next lassi.</p>
+        <button class="primary" id="featureBuy"></button>
+        </div><div class="controls"><button data-act="prev" aria-label="Previous fruit"></button><span id="position" aria-live="polite"></span><button data-act="next" aria-label="Next fruit"></button></div>
+    </section>
+    <section class="wrap picks"><div class="row"><h2>Fresh picks<span>.</span></h2><a class="more" href="shop.html">Shop all ↗</a></div><div id="grid"></div></section>
+<section class="wrap banner"><img src="images/furit.webp" alt="Mixed fresh fruit"><div><small>THE FRUIT BOX</small><h2>A little of<br>everything.</h2><p>Two kilos of apples, mangoes and pink guavas in one box.</p><button class="primary" data-act="view" data-id="3">Explore the box ↗</button></div></section></main><footer><div class="wrap row"><b>Fruitshop</b><a href="shop.html">Shop all</a><a href="about.html">About us</a><a href="contact.html">Contact & FAQ</a><button data-act="history">My orders</button><button data-act="policy">Delivery & privacy</button><small>Portfolio demo</small></div></footer>
+  <dialog aria-labelledby="title"></dialog>
+  <div id="toast" role="status"></div>
+  <noscript>Enable JavaScript to shop.</noscript>
+</body>
+</html>

@@ -1,0 +1,1124 @@
+/* =========================================
+   01. ROOT VARIABLES
+========================================= */
+
+:root {
+  --green: #101910;
+  --line: #e5e6e0;
+  --cream: #fff;
+  --yellow: #ccfc57;
+}
+
+/* =========================================
+   02. GLOBAL STYLING
+========================================= */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--cream);
+  color: var(--green);
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.wrap {
+  width: min(89%, 1350px);
+  margin: auto;
+}
+
+button,
+a,
+select {
+  cursor: pointer;
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  border: 0;
+  background: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 0;
+  min-height: 42px;
+  transition: 0.2s;
+}
+
+a:hover,
+footer button:hover {
+  text-decoration: underline;
+}
+
+svg {
+  width: 22px;
+  height: 22px;
+  flex: none;
+}
+
+img {
+  display: block;
+  object-fit: cover;
+  width: 100%;
+  height: 100%;
+}
+
+small {
+  color: #576457;
+  font-weight: normal;
+}
+
+/* =========================================
+   03. TYPOGRAPHY
+========================================= */
+
+h1,
+h2 {
+  font: 700 clamp(34px, 4vw, 66px) / 1 Arial;
+  letter-spacing: -0.065em;
+}
+
+h1 span,
+h2 span {
+  color: #87b61d;
+}
+
+/* =========================================
+   04. ANNOUNCEMENT BAR
+========================================= */
+
+.strip {
+  background: var(--yellow);
+  color: var(--green);
+  text-align: center;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 8px;
+}
+
+/* =========================================
+   05. ACCESSIBILITY
+========================================= */
+
+.skip {
+  position: absolute;
+  top: -100px;
+  background: white;
+  z-index: 5;
+}
+
+.skip:focus {
+  top: 0;
+}
+
+/* =========================================
+   06. COMMON FLEX LAYOUT
+========================================= */
+
+header,
+.row,
+nav,
+.tools,
+.controls,
+.logo,
+#filters,
+#lookup:not([hidden]) {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+header,
+.row {
+  justify-content: space-between;
+}
+
+/* =========================================
+   07. HEADER AND NAVIGATION
+========================================= */
+
+header {
+  height: 82px;
+}
+
+.logo {
+  font: 900 30px Arial;
+  letter-spacing: -2px;
+  gap: 5px;
+}
+
+.logo svg {
+  width: 38px;
+  height: 44px;
+}
+
+.logo circle {
+  fill: #97cb1e;
+}
+
+nav {
+  gap: 34px;
+  font-weight: 600;
+  font-size: 15px;
+}
+
+nav a {
+  transition: color 0.2s;
+}
+
+nav a:hover {
+  color: #597519;
+}
+
+nav [aria-current] {
+  text-decoration: underline;
+  text-decoration-color: #9acd28;
+  text-underline-offset: 8px;
+  text-decoration-thickness: 3px;
+}
+
+/* =========================================
+   08. HEADER ICONS AND TOOLS
+========================================= */
+
+.tools button,
+.controls button,
+.round {
+  min-width: 42px;
+  border-radius: 50%;
+}
+
+.tools button:hover,
+.round:hover,
+.controls button:hover {
+  background: #f1eedc;
+}
+
+.count {
+  background: var(--yellow);
+  color: var(--green);
+  border-radius: 50%;
+  min-width: 23px;
+  line-height: 23px;
+}
+
+/* =========================================
+   09. PRIMARY BUTTONS
+========================================= */
+
+.primary,
+.tools .primary {
+  background: var(--green);
+  color: white;
+  padding: 0 23px;
+  min-height: 49px;
+  border-radius: 40px;
+  font-weight: bold;
+}
+
+.primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 52px;
+  transition:
+    transform 0.2s,
+    background 0.2s;
+}
+
+.primary:hover,
+.tools .primary:hover {
+  background: #286643;
+}
+
+.primary:hover {
+  transform: translateY(-3px);
+  text-decoration: none;
+}
+
+.tools .primary {
+  padding: 0 17px;
+  min-height: 45px;
+  font-size: 14px;
+}
+
+/* =========================================
+   10. HERO SECTION
+========================================= */
+
+.hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  color: white;
+  background: #251d14;
+}
+
+/* Hero Background Image */
+
+.photo,
+.photo::after {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+}
+
+.photo::after {
+  content: "";
+  z-index: 1;
+  background:
+    linear-gradient(
+      90deg,
+      #120e08db,
+      rgba(22, 13, 2, 0.53) 37%,
+      transparent 76%
+    ),
+    linear-gradient(
+      0deg,
+      #140c026b,
+      transparent 25%
+    );
+}
+
+.photo img {
+  object-position: 50% 55%;
+}
+
+/* Hero Content */
+
+.copy {
+  width: min(89%, 1350px);
+  margin: auto;
+  padding: clamp(56px, 5vw, 90px) 0;
+}
+
+.eyebrow {
+  font-weight: bold;
+  font-size: 14px;
+  letter-spacing: 1.8px;
+  text-transform: uppercase;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.eyebrow::before {
+  content: "";
+  height: 10px;
+  width: 10px;
+  background: #9ccc2c;
+  border-radius: 50%;
+}
+
+.hero .eyebrow::before,
+.hero .primary {
+  background: var(--yellow);
+}
+
+.hero h1 {
+  font-size: clamp(76px, 8.1vw, 135px);
+  line-height: 0.88;
+  margin: 26px 0 22px;
+}
+
+.hero h1 span {
+  color: var(--yellow);
+}
+
+.copy p {
+  font-size: 18px;
+  margin-bottom: 30px;
+}
+
+.hero .primary {
+  color: #101910;
+  gap: 28px;
+}
+
+.hero .primary:hover {
+  background: white;
+}
+
+/* =========================================
+   11. HERO SLIDER CONTROLS
+========================================= */
+
+.controls {
+  position: absolute;
+  bottom: 10%;
+  right: max(5.5%, (100% - 1350px) / 2);
+  font-weight: bold;
+  text-shadow: 0 1px 4px #000;
+}
+
+.controls button {
+  width: 50px;
+  height: 50px;
+  background: #12140f66;
+  border: 1px solid #ffffffaa;
+  backdrop-filter: blur(12px);
+}
+
+.controls button:hover {
+  color: black;
+  background: white;
+}
+
+/* =========================================
+   12. FRESH PICKS SECTION
+========================================= */
+
+.picks {
+  padding: 58px 0 74px;
+}
+
+.picks > .row {
+  margin-bottom: 30px;
+}
+
+.more {
+  font-weight: 600;
+  border-bottom: 1px solid;
+  padding: 4px 0;
+}
+
+/* =========================================
+   13. SHOP SECTION
+========================================= */
+
+#shop {
+  padding: 54px 0;
+  scroll-margin: 12px;
+}
+
+/* =========================================
+   14. FILTERS AND SORTING
+========================================= */
+
+select,
+#filters button,
+.outline {
+  border-radius: 32px;
+  border: 1px solid var(--line);
+  background: transparent;
+  padding: 10px 17px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+#filters {
+  gap: 8px;
+  flex-wrap: wrap;
+  margin: 22px 0;
+}
+
+#filters [aria-pressed="true"],
+#filters button:hover,
+.outline:hover {
+  background: var(--green);
+  color: white;
+}
+
+/* =========================================
+   15. SEARCH SECTION
+========================================= */
+
+#lookup {
+  margin-bottom: 18px;
+}
+
+/* =========================================
+   16. PRODUCT GRID
+========================================= */
+
+#grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px 20px;
+}
+
+article {
+  position: relative;
+  min-width: 0;
+}
+
+/* =========================================
+   17. PRODUCT IMAGES
+========================================= */
+
+.picture {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1.2;
+  overflow: hidden;
+  border-radius: 16px;
+  background: #f3f4ee;
+}
+
+.picture img {
+  transition: transform 0.6s
+    cubic-bezier(0.2, 0.7, 0.3, 1);
+}
+
+.picture:hover img {
+  transform: scale(1.05);
+}
+
+/* =========================================
+   18. WISHLIST BUTTON
+========================================= */
+
+.save {
+  position: absolute;
+  right: 12px;
+  top: 12px;
+  background: white;
+}
+
+.save:hover {
+  transform: scale(1.1);
+}
+
+[aria-pressed="true"] svg {
+  fill: #de493d;
+  color: #de493d;
+}
+
+/* =========================================
+   19. PRODUCT INFORMATION
+========================================= */
+
+article .row {
+  margin-top: 13px;
+  gap: 4px;
+}
+
+.name {
+  font-size: 19px;
+  font-weight: bold;
+  min-height: 30px;
+  text-align: left;
+}
+
+.name:hover {
+  text-decoration: underline;
+}
+
+/* =========================================
+   20. ADD TO CART BUTTON
+========================================= */
+
+.add {
+  background: var(--yellow);
+  color: #101910;
+}
+
+.add:hover {
+  background: var(--green);
+  color: white;
+  transform: rotate(90deg);
+}
+
+/* =========================================
+   21. PROMOTIONAL BANNER
+========================================= */
+
+.banner,
+.split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  overflow: hidden;
+}
+
+.banner {
+  background: #f1f5e7;
+  border-radius: 24px;
+  margin-bottom: 72px;
+}
+
+.banner > div {
+  padding: 9%;
+}
+
+.banner small {
+  letter-spacing: 2px;
+  font-weight: bold;
+}
+
+.banner h2 {
+  margin-top: 18px;
+}
+
+.banner p,
+.split p {
+  margin: 20px 0 28px;
+  max-width: 480px;
+  font-size: 18px;
+}
+
+/* =========================================
+   22. ABOUT AND CONTACT PAGES
+========================================= */
+
+.split {
+  min-height: 68vh;
+  gap: 6%;
+  padding: 68px 0;
+}
+
+.split img {
+  border-radius: 22px;
+  height: 480px;
+}
+
+.split h1 {
+  font-size: clamp(48px, 5vw, 82px);
+  margin: 24px 0;
+}
+
+/* =========================================
+   23. FREQUENTLY ASKED QUESTIONS
+========================================= */
+
+.faq {
+  background: #f2f5ed;
+  padding: 9%;
+  border-radius: 24px;
+}
+
+.faq h2 {
+  margin-bottom: 22px;
+}
+
+.faq details {
+  border-top: 1px solid #cdd3c8;
+  padding: 18px 0;
+}
+
+.faq summary {
+  font-size: 18px;
+}
+
+.faq details[open] summary {
+  margin-bottom: 12px;
+}
+
+summary {
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* =========================================
+   24. MODAL AND DIALOG BOX
+========================================= */
+
+dialog {
+  color: inherit;
+  background: var(--cream);
+  border: none;
+  border-radius: 24px;
+  padding: 25px;
+  width: min(460px, 94%);
+  max-height: 92dvh;
+}
+
+dialog::backdrop {
+  background: #0c241c88;
+}
+
+body:has(dialog[open]) {
+  overflow: hidden;
+}
+
+dialog h2 {
+  font-size: 32px;
+}
+
+dialog .row,
+dialog p,
+dialog img,
+dialog details,
+form label {
+  margin-bottom: 16px;
+}
+
+dialog img {
+  height: 210px;
+  border-radius: 16px;
+}
+
+dialog .primary,
+dialog .outline {
+  width: 100%;
+  margin-top: 9px;
+}
+
+dialog article .picture img {
+  height: 100%;
+  margin: 0;
+}
+
+dialog article .picture {
+  aspect-ratio: 2;
+}
+
+/* =========================================
+   25. SHOPPING CART
+========================================= */
+
+.line {
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 13px;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.line img {
+  width: 60px;
+  height: 60px;
+  margin: 0;
+  border-radius: 10px;
+}
+
+.grow {
+  flex: 1;
+}
+
+/* =========================================
+   26. QUANTITY CONTROLS
+========================================= */
+
+.step {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  border: 1px solid var(--line);
+  border-radius: 30px;
+}
+
+.step button {
+  min-width: 38px;
+}
+
+.link {
+  text-decoration: underline;
+  font-size: 14px;
+}
+
+/* =========================================
+   27. CHECKOUT FORM
+========================================= */
+
+input,
+form select {
+  width: 100%;
+  padding: 11px;
+  border-radius: 10px;
+  border: 1px solid #abb4aa;
+  background: white;
+  font-size: 16px;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+/* =========================================
+   28. TOAST NOTIFICATION
+========================================= */
+
+#toast:not(:empty) {
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--green);
+  color: white;
+  padding: 12px 22px;
+  border-radius: 32px;
+  width: max-content;
+  max-width: 94%;
+  pointer-events: none;
+}
+
+/* =========================================
+   29. FOOTER
+========================================= */
+
+footer {
+  background: #101910;
+  color: white;
+  border-top: 1px solid var(--line);
+  padding: 44px 0;
+  font-size: 14px;
+}
+
+footer .row {
+  flex-wrap: wrap;
+}
+
+footer b {
+  font-size: 24px;
+  letter-spacing: -1px;
+}
+
+footer small {
+  color: var(--yellow);
+}
+
+/* =========================================
+   30. ANIMATIONS
+========================================= */
+
+/* Fade Up Animation */
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(17px);
+  }
+
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* Image Zoom Animation */
+
+@keyframes zoom {
+  from {
+    transform: scale(1.065);
+    opacity: 0.6;
+  }
+
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/* Animation Settings */
+
+@media (prefers-reduced-motion: no-preference) {
+  .enter img {
+    animation: zoom 1.2s ease-out;
+  }
+
+  .enter .copy,
+  .split,
+  .catalog,
+  dialog[open],
+  .banner {
+    animation: rise 0.5s ease-out both;
+  }
+
+  article {
+    animation: rise 0.45s ease-out both;
+  }
+
+  article:nth-child(2) {
+    animation-delay: 0.07s;
+  }
+
+  article:nth-child(3) {
+    animation-delay: 0.14s;
+  }
+
+  article:nth-child(4) {
+    animation-delay: 0.21s;
+  }
+
+  .primary:hover svg {
+    transform: translateX(4px);
+  }
+
+  svg {
+    transition: transform 0.25s;
+  }
+}
+
+/* =========================================
+   31. TABLET RESPONSIVE DESIGN
+   Maximum Width: 930px
+========================================= */
+
+@media (max-width: 930px) {
+  header {
+    flex-wrap: wrap;
+    height: auto;
+    padding: 14px 0 20px;
+    gap: 10px;
+  }
+
+  nav {
+    order: 3;
+    width: 100%;
+    justify-content: center;
+  }
+
+  #grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .tools {
+    gap: 4px;
+  }
+
+  .wrap,
+  .copy {
+    width: 92%;
+  }
+
+  .controls {
+    bottom: 24px;
+    right: 4%;
+  }
+
+  .logo {
+    font-size: 25px;
+  }
+}
+
+/* =========================================
+   32. MOBILE RESPONSIVE DESIGN
+   Maximum Width: 700px
+========================================= */
+
+@media (max-width: 700px) {
+  /* Announcement Bar */
+
+  .strip {
+    font-size: 11px;
+  }
+
+  /* Logo */
+
+  .logo {
+    font-size: 23px;
+    gap: 1px;
+  }
+
+  .logo svg {
+    width: 29px;
+  }
+
+  /* Header Tools */
+
+  .tools {
+    gap: 0;
+  }
+
+  .tools .primary {
+    padding: 0 10px;
+    gap: 4px;
+  }
+
+  .cartText {
+    display: none;
+  }
+
+  /* Navigation */
+
+  nav {
+    gap: 0;
+    justify-content: space-around;
+    font-size: 14px;
+  }
+
+  /* Hero Section */
+
+  .hero h1 {
+    font-size: clamp(62px, 16vw, 85px);
+  }
+
+  .copy {
+    padding: 52px 0 96px;
+  }
+
+  .copy p {
+    max-width: 270px;
+    font-size: 16px;
+  }
+
+  .photo::after {
+    background:
+      linear-gradient(
+        90deg,
+        #0b0a04b8,
+        #120d0340
+      ),
+      linear-gradient(
+        0deg,
+        #150e0399,
+        transparent 45%
+      );
+  }
+
+  .controls button {
+    width: 44px;
+    height: 44px;
+  }
+
+  .eyebrow {
+    font-size: 12px;
+  }
+
+  /* Shop Section */
+
+  .picks,
+  #shop {
+    padding: 36px 0;
+  }
+
+  .picks > .row {
+    margin-bottom: 20px;
+  }
+
+  /* Sorting */
+
+  select {
+    max-width: 122px;
+    padding: 10px;
+  }
+
+  form select {
+    max-width: none;
+  }
+
+  /* Filters */
+
+  #filters {
+    gap: 5px;
+    margin: 16px 0;
+  }
+
+  #filters button {
+    padding: 8px 10px;
+    font-size: 13px;
+  }
+
+  /* Product Grid */
+
+  #grid {
+    gap: 22px 12px;
+  }
+
+  .picture {
+    aspect-ratio: 1;
+  }
+
+  .save {
+    right: 6px;
+    top: 6px;
+  }
+
+  .name {
+    font-size: 16px;
+  }
+
+  article .row {
+    font-size: 14px;
+  }
+
+  /* Modal */
+
+  dialog {
+    padding: 16px;
+  }
+
+  /* About and Contact */
+
+  .split,
+  .banner {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .split {
+    padding: 36px 0;
+  }
+
+  .split img,
+  .banner img {
+    height: 245px;
+  }
+
+  .banner > div {
+    padding: 0 7% 8%;
+  }
+
+  /* Footer */
+
+  footer .row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+
+  footer button {
+    justify-content: start;
+  }
+}
+
+/* =========================================
+   33. SMALL MOBILE DEVICES
+   Maximum Width: 420px
+========================================= */
+
+@media (max-width: 420px) {
+  .eyebrow {
+    letter-spacing: 1px;
+  }
+}
+
+/* =========================================
+   34. EXTRA SMALL MOBILE DEVICES
+   Maximum Width: 380px
+========================================= */
+
+@media (max-width: 380px) {
+  article .row {
+    flex-wrap: wrap;
+  }
+}
+
+/* =========================================
+   35. EXTRA SMALL SCREENS
+   Maximum Width: 370px
+========================================= */
+
+@media (max-width: 370px) {
+  .logo {
+    font-size: 20px;
+  }
+
+  #shop h1 {
+    font-size: 28px;
+  }
+}
+
+/* =========================================
+   36. REDUCED MOTION ACCESSIBILITY
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+  }
+}
